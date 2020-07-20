@@ -1,6 +1,6 @@
-Welcome to the AirBnB-Clone-Project wiki!
+Welcome to the HeirBnB wiki!
 
-## **AirBnB_Clone Design Documents**
+## **HeirBnB Design Documents**
 
 * MVP list
 * Schema
