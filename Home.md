@@ -2,5 +2,5 @@ Welcome to the HeirBnB wiki!
 
 ## **HeirBnB Design Documents**
 
-* MVP list
+* [MVP List](https://github.com/okj203/AirBnB-Clone-Project/wiki/MVP-List)
 * Schema
