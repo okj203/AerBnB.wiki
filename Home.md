@@ -5,5 +5,5 @@ Welcome to the HeirBnB wiki!
 * [MVP List](https://github.com/okj203/AirBnB-Clone-Project/wiki/MVP-List)
 * [Schema](https://github.com/okj203/AirBnB-Clone-Project/wiki/Schema)
 * [Sample State](https://github.com/okj203/AirBnB-Clone-Project/wiki/Sample-State)
-* [Front End](https://github.com/okj203/AirBnB-Clone-Project/wiki/Frontend-Routes)
+* [Frontend Routes](https://github.com/okj203/AirBnB-Clone-Project/wiki/Frontend-Routes)
 * [Backend Routes](https://github.com/okj203/AirBnB-Clone-Project/wiki/Backend-Routes)
