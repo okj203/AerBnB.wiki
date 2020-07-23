@@ -5,3 +5,4 @@ Welcome to the HeirBnB wiki!
 * [MVP List](https://github.com/okj203/AirBnB-Clone-Project/wiki/MVP-List)
 * [Schema](https://github.com/okj203/AirBnB-Clone-Project/wiki/Schema)
 * [Sample State](https://github.com/okj203/AirBnB-Clone-Project/wiki/Sample-State)
+* [Schema](https://github.com/okj203/AirBnB-Clone-Project/wiki/Schema)
