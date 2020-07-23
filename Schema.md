@@ -1,5 +1,0 @@
-### users
-
-### spots
-
-### reviews
