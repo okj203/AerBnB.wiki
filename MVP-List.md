@@ -1,4 +1,4 @@
-HeirBnB, an AirBnB clone, is a website which allows people to rent out their properties inherited from their rich parents to strangers. 
+AerBnB, an AirBnB clone, is a website which allows people to rent out their properties to strangers. 
 
 ### 1. Hosting on Heroku (07/27/20)
 
