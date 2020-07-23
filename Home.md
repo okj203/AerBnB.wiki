@@ -6,3 +6,4 @@ Welcome to the HeirBnB wiki!
 * [Schema](https://github.com/okj203/AirBnB-Clone-Project/wiki/Schema)
 * [Sample State](https://github.com/okj203/AirBnB-Clone-Project/wiki/Sample-State)
 * [Schema](https://github.com/okj203/AirBnB-Clone-Project/wiki/Schema)
+* [Backend Routes](https://github.com/okj203/AirBnB-Clone-Project/wiki/Backend-Routes)
