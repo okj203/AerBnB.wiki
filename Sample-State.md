@@ -1,5 +1,5 @@
 {
-  entities: {
+ entities: {
     spots: {
       1: {
         id: 1,
