@@ -42,6 +42,8 @@
 | id          | integer   | not null, primary key          |
 | spot_id     | integer   | not null, indexed, foreign_key |
 | user_id     | string    | not null, indexed, foreign_key |
+| edit        | date      |                                |
+| cancel      | boolean   |                                |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
