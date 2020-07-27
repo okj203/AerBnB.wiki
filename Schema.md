@@ -32,7 +32,6 @@
 * owner_id references users
 * index on owner_id
 * belongs_to owner_id
-* has_many rooms
 * has_many bookings
 * has_many reviews
 
