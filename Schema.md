@@ -40,7 +40,7 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| spot_name   | string    | not null, indexed, unique      |
+| spot_id     | integer   | not null, indexed, foreign_key |
 | user_id     | string    | not null, indexed, foreign_key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
