@@ -90,18 +90,21 @@
       1: {
         id: 1,
         author_id: 10,
+        spot_id: 1,
         body: ""
       }
 
       2: {
         id: 2,
         author_id: 11,
+        spot_id: 2,
         body: ""
       }
 
       3: {
         id: 3,
         author_id: 12,
+        spot_id: 3,
         body: ""
       }
     }
