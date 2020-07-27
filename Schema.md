@@ -42,6 +42,8 @@
 | id          | integer   | not null, primary key          |
 | spot_id     | integer   | not null, indexed, foreign_key |
 | user_id     | string    | not null, indexed, foreign_key |
+| check_in    | date      | not null                       |
+| check_out   | date      | not null                       |
 | edit        | date      |                                |
 | cancel      | boolean   |                                |
 | created_at  | datetime  | not null                       |
